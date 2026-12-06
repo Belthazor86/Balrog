@@ -1,15 +1,15 @@
 
 # **Balrog: The Portable Flash Player**   [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-Balrog is a portable flash and HTML 5 player that is optimized to play swf and HTML 5 games. 
+Balrog is a portable flash player that has the ability to play flash games using its ruffle build in player and flash player tools 
 
 ---
 
 **Key Features**
 
 + 100% Portable: Runs directly without installation perfect for USB drives.
-+ Games: Add flash and HTML 5 games in respective folders
-+ Support: Adobe Flash Player and Macromedia Projectors tools 
++ Games: Add as many flash games as you want
++ Support: Ruffle and Adobe Flash Player
 
 
 ---
