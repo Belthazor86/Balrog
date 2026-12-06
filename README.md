@@ -1,7 +1,9 @@
 
 # **Balrog: The Portable Flash Player**   [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-Balrog is a portable flash player that has the ability to play flash games using its ruffle build in player and flash player tools 
+A Balrog is a demonic creature of shadow and flame from J.R.R. Tolkien's Middle-earth legendarium, originally Maiar spirits corrupted by the Dark Lord Morgoth **[more](https://en.wikipedia.org/wiki/Balrog)**
+
+Description: Balrog is a portable flash player that has the ability to play flash games using its ruffle build in player and flash player tools 
 
 ---
 
