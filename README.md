@@ -37,6 +37,10 @@ graph TD
     file1 --> filea["game1.swf"]
     file1 --> fileb["game2.swf"]
 
+
+    file2 --> filec["game1.swf"]
+    file2 --> filed["game2.swf"]
+
 ```
 
 ---
