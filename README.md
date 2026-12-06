@@ -54,7 +54,9 @@ graph TD
 > 
 > 📝 **Usage:** Balrog is for personal use only.
 >
-> 🆘 **Help:** If you have any issues with Balrog please reach out politely in GitHub Discussions
+> 🆘 **Help:** If you have any issues with Balrog please reach out politely in GitHub Discussions.
+>
+> 🛡️ **Security:** Balrog is scanned with VirusTotal.
 
 
 <p align="center">
