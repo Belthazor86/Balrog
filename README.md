@@ -10,6 +10,7 @@ Balrog is a portable flash player that has the ability to play flash games using
 + 100% Portable: Runs directly without installation perfect for USB drives.
 + Games: Add as many flash games as you want
 + Support: Ruffle and Adobe Flash Player
++ Assigning: Flash folders can be assigned in the settings.
 
 
 ---
