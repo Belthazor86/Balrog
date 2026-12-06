@@ -16,7 +16,8 @@ Balrog is a portable flash and HTML 5 player that is optimized to play swf and H
 
 **Instructions**
 
-1. Add flash games to the games folder
+1. Create category folders in the games folders
+2. Add flash games to the category folders
 4. Play games with both Adobe Flash Player and Ruffle tools
  
 ---
@@ -28,24 +29,13 @@ graph TD
 
 
     Games --> file1["Boomerang/"]
-    Games --> file2["Cartoon Network/"]
-    Games --> file3["DC/"]
-    Games --> file4["Marvel/"]
+    Games --> file2["DC/"]
 
+    Tools --> file3["Adobe Flash Player"]
+    Tools --> file4["Ruffle"]
 
-    file1 --> file4["game1.swf"]
-    file1 --> file5["game2.swf"]
-    file1 --> file6["game3.swf"]
-
-
-    file2 --> file7["game1.html"]
-    file2 --> file8["game2.html"]
-    file2 --> file9["game3.html"]
-
-
-    file3 --> file10["Adobe Flash Players/"]
-    file3 --> file11["Macromedia Projector/"]
-
+    file1 --> filea["game1.swf"]
+    file1 --> fileb["game2.swf"]
 
 ```
 
